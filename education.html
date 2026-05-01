@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Education & Certifications | Akshatha S U</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">AKSHATHA S U</div>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="education.html">Education</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <div class="mobile-nav-toggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="education-page">
+            <div class="container">
+                <div class="section-title reveal">
+                    <span class="badge">Academic Journey</span>
+                    <h1>Education</h1>
+                </div>
+
+                <div class="timeline reveal">
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <span class="year">2023 - 2026</span>
+                            <h3>Bachelor's of Computer Science</h3>
+                            <p class="institution">Tumkur University, Karnataka</p>
+                            <p>Specializing in software development, data structures, and computer architecture. Maintaining a strong academic record and participating in technical associations.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <span class="year">2021 - 2023</span>
+                            <h3>Pre-University Education</h3>
+                            <p class="institution">Tiptur Education Society</p>
+                            <p>Focused on Physics, Chemistry, Mathematics, and Computer Science.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="section-title reveal" style="margin-top: 8rem;">
+                    <span class="badge">Recognition</span>
+                    <h1>Certifications</h1>
+                    <p>Coming soon! I will be updating my latest certifications here.</p>
+                </div>
+
+                <div class="cert-grid reveal">
+                    <div class="cert-card placeholder">
+                        <div class="cert-icon"><i class="fas fa-certificate"></i></div>
+                        <h3>New Certification</h3>
+                        <p>Loading soon...</p>
+                    </div>
+                    <div class="cert-card placeholder">
+                        <div class="cert-icon"><i class="fas fa-certificate"></i></div>
+                        <h3>New Certification</h3>
+                        <p>Loading soon...</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="logo" style="color: white; margin-bottom: 2rem;">AKSHATHA S U</div>
+            <ul class="footer-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="footer-socials">
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+                <a href="#"><i class="fab fa-github"></i></a>
+                <a href="mailto:akshathaakshu633@gmail.com"><i class="fas fa-envelope"></i></a>
+            </div>
+            <p class="copyright">&copy; 2026 Akshatha S U. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <style>
+        .education-page {
+            padding-top: 150px;
+        }
+        .timeline {
+            max-width: 800px;
+            margin: 4rem auto;
+            position: relative;
+            padding-left: 3rem;
+        }
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0;
+            width: 2px;
+            height: 100%;
+            background: var(--accent-color);
+            opacity: 0.3;
+        }
+        .timeline-item {
+            margin-bottom: 4rem;
+            position: relative;
+        }
+        .timeline-dot {
+            position: absolute;
+            left: -3.45rem;
+            top: 5px;
+            width: 16px;
+            height: 16px;
+            background: var(--accent-color);
+            border-radius: 50%;
+            box-shadow: 0 0 0 5px rgba(166, 124, 82, 0.2);
+        }
+        .timeline-content {
+            background: var(--white);
+            padding: 2.5rem;
+            border-radius: 20px;
+            box-shadow: var(--shadow-sm);
+            border: 1px solid rgba(74, 55, 40, 0.05);
+        }
+        .year {
+            display: inline-block;
+            background: var(--accent-color);
+            color: white;
+            padding: 0.3rem 1rem;
+            border-radius: 50px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+        }
+        .institution {
+            color: var(--secondary-color);
+            font-weight: 600;
+            margin-bottom: 1rem;
+        }
+        .cert-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+        .cert-card {
+            background: var(--white);
+            padding: 2.5rem;
+            border-radius: 20px;
+            text-align: center;
+            border: 1px dashed var(--accent-color);
+            opacity: 0.6;
+        }
+        .cert-icon {
+            font-size: 2.5rem;
+            color: var(--accent-color);
+            margin-bottom: 1.5rem;
+        }
+
+        @media (max-width: 768px) {
+            .timeline {
+                padding-left: 2rem;
+            }
+            .timeline-dot {
+                left: -2.45rem;
+            }
+        }
+    </style>
+</body>
+</html>
